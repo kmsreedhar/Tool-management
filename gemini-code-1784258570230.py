@@ -325,3 +325,4 @@ elif menu == "📈 Mould Life & Fatigue Tracking":
             conn.commit()
             conn.close()
             st.success("Lifecycle framework status parameters stored.")
+            plotly
